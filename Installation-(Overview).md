@@ -1,1 +1,1 @@
-Will com up soon with details
+Will come up soon with details
