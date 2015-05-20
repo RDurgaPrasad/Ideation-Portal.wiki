@@ -1,5 +1,6 @@
-Welcome to the Ideagen wiki!
-Introduction
+# Welcome to the Ideagen wiki!
+
+**## Introduction**
 
 CSC's next-gen Idea Generation innovation program aligns research with CSC's strategic and technology goals. The mission is to leverage research results for CSC strategy, offerings and competitive intelligence.
 
