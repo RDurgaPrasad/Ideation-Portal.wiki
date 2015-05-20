@@ -1,0 +1,1 @@
+This emphasizes on the process needs to follow while contributing ti this project, such as 'naming conventions', 'logging', 'Database naming culture', 'commit comments' etc..
